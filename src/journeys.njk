@@ -1,0 +1,43 @@
+---
+layout: base.njk
+title: Journeys
+permalink: /journeys/
+description: Every post on Enjoying the journey, grouped by trip — from the first blue-highway drive in 2010 to the latest journey.
+---
+<header class="page-header">
+  <h1>Journeys</h1>
+  <p class="page-lede">{{ collections.posts.length }} posts across {{ collections.journeys.length }} journeys since {{ site.since }}. Each journey reads in order, first day to last.</p>
+</header>
+
+<nav class="year-jump" aria-label="Jump to a year">
+  {%- set navYear = "" %}
+  {%- for j in collections.journeys %}
+    {%- set y = j.from | year %}
+    {%- if y != navYear %}<a href="#y{{ y }}">{{ y }}</a>{% set navYear = y %}{% endif %}
+  {%- endfor %}
+</nav>
+
+{%- set lastYear = "" %}
+{%- for j in collections.journeys %}
+{%- set y = j.from | year %}
+{%- if y != lastYear %}
+<h2 class="year-heading" id="y{{ y }}">{{ y }}</h2>
+{%- set lastYear = y %}
+{%- endif %}
+<section class="journey" id="{{ j.id }}">
+  {%- set cover = j.posts[0].templateContent | firstImage %}
+  {%- for p in j.posts %}{% if not cover %}{% set cover = p.templateContent | firstImage %}{% endif %}{% endfor %}
+  <div class="journey-head">
+    {%- if cover %}<a class="journey-cover" href="{{ j.posts[0].url }}" tabindex="-1" aria-hidden="true"><img src="{{ cover }}" alt="" loading="lazy" decoding="async"></a>{% endif %}
+    <div>
+      <h3 class="journey-title">{{ j.title }}</h3>
+      <p class="journey-meta">{{ j.from | readableDate }}{% if j.to != j.from %} – {{ j.to | readableDate }}{% endif %} <span aria-hidden="true">·</span> {{ j.posts.length }} post{% if j.posts.length != 1 %}s{% endif %}</p>
+    </div>
+  </div>
+  <ol class="journey-posts">
+    {%- for p in j.posts %}
+    <li><time datetime="{{ p.data.postDate }}">{{ p.data.postDate | shortDate }}</time> <a href="{{ p.url }}">{{ p.data.title }}</a></li>
+    {%- endfor %}
+  </ol>
+</section>
+{%- endfor %}

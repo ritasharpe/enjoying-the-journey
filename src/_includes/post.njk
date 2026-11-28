@@ -1,0 +1,54 @@
+---
+layout: base.njk
+---
+{%- set keyParts = page.url.split("/") %}
+{%- set commentKey = keyParts[1] + "/" + keyParts[2] + "/" + keyParts[3] %}
+{%- set comments = legacyComments[commentKey] %}
+<article class="post h-entry">
+  <header class="post-header">
+    {%- if journey %}
+    <p class="post-journey"><a href="/journeys/#j{{ journey.from | replace('-', '') }}">{{ journey.title }}</a></p>
+    {%- endif %}
+    <h1 class="post-title p-name">{{ title }}</h1>
+    <p class="post-meta"><time class="dt-published" datetime="{{ postDate }}">{{ postDate | readableDate }}</time></p>
+  </header>
+
+  <div class="post-body e-content">
+    {{ content | safe }}
+  </div>
+
+  {%- if lostPhotos or lostVideos %}
+  <aside class="post-note">
+    {%- if lostPhotos %}{{ lostPhotos }} photo{% if lostPhotos > 1 %}s{% endif %} from this post {% if lostPhotos > 1 %}were{% else %}was{% endif %} lost when the app originally used to publish it shut down. {% endif -%}
+    {%- if lostVideos %}A video that was embedded here is no longer available online.{% endif %}
+  </aside>
+  {%- endif %}
+
+
+  {%- if comments and comments.length %}
+  <section class="comments" aria-labelledby="comments-title">
+    <h2 id="comments-title">Comments from the original blog</h2>
+    <ol class="comment-list">
+      {%- for c in comments %}
+      <li class="comment">
+        <p class="comment-meta"><strong>{{ c.author }}</strong> <time datetime="{{ c.date }}">{{ c.date.slice(0, 10) | readableDate }}</time></p>
+        <div class="comment-body">{{ c.body | markdown | safe }}</div>
+      </li>
+      {%- endfor %}
+    </ol>
+  </section>
+  {%- endif %}
+
+  <nav class="post-nav" aria-label="Neighbouring posts">
+    {%- if olderPost %}
+    <a class="post-nav-older" href="{{ olderPost.url }}"><span>Earlier</span>{{ olderPost.data.title }}</a>
+    {%- else %}<span></span>{%- endif %}
+    {%- if newerPost %}
+    <a class="post-nav-newer" href="{{ newerPost.url }}"><span>Later</span>{{ newerPost.data.title }}</a>
+    {%- endif %}
+  </nav>
+
+  {%- if site.email %}
+  <p class="reply"><a href="mailto:{{ site.email }}?subject={{ title | urlencode }}">Reply to Rita by email</a></p>
+  {%- endif %}
+</article>

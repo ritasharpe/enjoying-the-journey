@@ -1,0 +1,32 @@
+---
+layout: base.njk
+pagination:
+  data: collections.posts
+  size: 12
+  alias: posts
+permalink: "{% if pagination.pageNumber == 0 %}/{% else %}/page/{{ pagination.pageNumber + 1 }}/{% endif %}"
+eleventyComputed:
+  title: "{% if pagination.pageNumber > 0 %}Page {{ pagination.pageNumber + 1 }}{% endif %}"
+---
+
+<section class="post-list" aria-label="Posts">
+  {%- for post in posts %}
+  {%- set thumb = post.templateContent | firstImage %}
+  <article class="card{% if not thumb %} card-nophoto{% endif %}">
+    {%- if thumb %}
+    <a class="card-photo" href="{{ post.url }}" tabindex="-1" aria-hidden="true"><img src="{{ thumb }}" alt="" loading="lazy" decoding="async"></a>
+    {%- endif %}
+    <div class="card-text">
+      <p class="card-meta"><time datetime="{{ post.data.postDate }}">{{ post.data.postDate | readableDate }}</time>{% if post.data.journey %} <span aria-hidden="true">·</span> <a href="/journeys/#j{{ post.data.journey.from | replace('-', '') }}">{{ post.data.journey.title }}</a>{% endif %}</p>
+      <h2 class="card-title"><a href="{{ post.url }}">{{ post.data.title }}</a></h2>
+      <p class="card-excerpt">{{ post.templateContent | excerpt(40) }}</p>
+    </div>
+  </article>
+  {%- endfor %}
+</section>
+
+<nav class="pager" aria-label="Pages">
+  {%- if pagination.href.previous %}<a class="pager-newer" href="{{ pagination.href.previous }}">‹ Newer posts</a>{% else %}<span></span>{% endif %}
+  <span class="pager-count">Page {{ pagination.pageNumber + 1 }} of {{ pagination.pages.length }}</span>
+  {%- if pagination.href.next %}<a class="pager-older" href="{{ pagination.href.next }}">Older posts ›</a>{% else %}<span></span>{% endif %}
+</nav>
