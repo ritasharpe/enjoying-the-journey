@@ -70,7 +70,7 @@ From now on, every push to GitHub rebuilds and republishes the site automaticall
 ## Step 4 — Final touches (five minutes)
 
 1. Open `src/_data/site.json` in any text editor (or ask Claude) and set:
-   - `"url"` to the real address, e.g. `"https://ritasharpe.com"` (used by the RSS feed, the sitemap and
+   - `"url"` to the real address, e.g. `"https://ritasharpe.com"` (used by the sitemap and
      link previews when a post is shared);
    - `"email"` to her email address if she wants a "Reply to Rita by email" link under each post
      (leave it `""` for no link).
@@ -78,8 +78,6 @@ From now on, every push to GitHub rebuilds and republishes the site automaticall
    were drafted during the migration.
 3. Publish the change: in GitHub Desktop, write a summary, **Commit to main**, then **Push origin**.
    Two minutes later the live site reflects it.
-4. Open `https://<her domain>/feed.xml` once to confirm the feed works for anyone subscribed with a
-   feed reader.
 
 ## Step 5 — Set up Claude for day-to-day posting
 

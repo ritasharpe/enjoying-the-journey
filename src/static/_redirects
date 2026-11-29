@@ -1,7 +1,5 @@
 # Old Blogger addresses keep working on the new domain.
 # e.g. /2026/10/home-away-from-home.html  ->  /2026/10/home-away-from-home/
 /:year/:month/:slug.html   /:year/:month/:slug/   301
-/feeds/posts/default*      /feed.xml              301
-/feeds/*                   /feed.xml              301
 /search/*                  /journeys/             302
 /p/*                       /about/                302
