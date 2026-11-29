@@ -1,6 +1,6 @@
 ---
 title: "Rhubarb preserves"
-category: Other
+category: Sweet
 ---
 
 - 4 lb rhubarb, chopped
