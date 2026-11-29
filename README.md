@@ -14,6 +14,11 @@ rebuilt as a fast, simple website that she publishes herself with Claude.
 | Write and publish a post | `HOW-TO-POST.md` (for Rita) and `CLAUDE.md` (for Claude) |
 | Change the look, the tagline, the About page | the notes below |
 
+## How changes go live
+
+The `main` branch is protected: changes are proposed on a separate branch as a pull request on GitHub,
+reviewed, and then merged. Cloudflare rebuilds the site once a pull request is merged into `main`.
+
 ## Folder map
 
 ```
