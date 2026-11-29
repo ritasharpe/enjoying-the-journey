@@ -81,15 +81,17 @@ If it isn't, skip the preview — the live site is the preview; a mistake is fix
 
 ## Publishing
 
-```
-git add -A
-git commit -m "New post: When in Rome…"
-git push
-```
+Rita and Randy merge every pull request themselves in GitHub — they are learning the process.
+**Never merge a pull request, enable auto-merge, or push directly to `main`.**
 
-If `git push` asks for a login, GitHub Desktop (if installed) is signed in and can push with its
-"Push origin" button instead. After the push, Cloudflare rebuilds the site; it is live in one to two
-minutes at the site address in `src/_data/site.json`. Tell Rita the address of the new post.
+1. Commit the post on your working branch (`git commit -m "New post: When in Rome…"`) and push it.
+2. Open a pull request into `main`, titled with the commit message.
+3. Give Rita the pull request link and remind her: scroll down, click **Merge pull request**, then
+   **Confirm merge**; it is done when the badge turns purple and says **Merged**.
+4. Tell her the new post's address (site address in `src/_data/site.json`). It is live one to two
+   minutes after she merges.
+
+If she asks for changes before merging, push them to the same branch; the same link updates.
 
 ## Journeys
 
