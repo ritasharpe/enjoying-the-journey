@@ -16,8 +16,10 @@ Pages, which rebuilds automatically every time changes are pushed to GitHub.
    `src/images/` at a sensible size (long side 1400 px, JPEG) so the site stays fast.
 4. **Don't touch the machinery** (`eleventy.config.js`, `src/_includes/`, `src/static/`, `package.json`)
    unless she asks for a design or feature change. Posting never requires it.
-5. **Publish only when she says to.** Writing a post = creating a file. Publishing = commit + push.
-   Confirm with her before pushing; after pushing, tell her the site will update in a minute or two.
+5. **Publish only when she says to — and always through a pull request.** Writing a post = creating a
+   file. When she says to publish, commit, push to a working branch (never straight to `main`) and open a
+   pull request on GitHub for her to review and merge herself. Give her the link. Keep doing this until
+   she says otherwise. The site updates a minute or two after she merges the pull request.
 
 ## How the site is organised
 
@@ -81,15 +83,19 @@ If it isn't, skip the preview — the live site is the preview; a mistake is fix
 
 ## Publishing
 
+Rita reviews and merges every change herself, so publishing always goes through a pull request:
+
 ```
+git checkout -b new-post-when-in-rome        # a working branch, never main
 git add -A
 git commit -m "New post: When in Rome…"
-git push
+git push -u origin new-post-when-in-rome
 ```
 
-If `git push` asks for a login, GitHub Desktop (if installed) is signed in and can push with its
-"Push origin" button instead. After the push, Cloudflare rebuilds the site; it is live in one to two
-minutes at the site address in `src/_data/site.json`. Tell Rita the address of the new post.
+Then open a pull request on GitHub from that branch into `main`, and give Rita the link. She merges it
+herself with the "Merge pull request" button. Once it is merged, Cloudflare rebuilds the site; it is live
+in one to two minutes at the site address in `src/_data/site.json`. Tell Rita the address the new post
+will have.
 
 ## Journeys
 
