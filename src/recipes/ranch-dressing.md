@@ -1,6 +1,6 @@
 ---
 title: "Ranch Dressing"
-category: Other
+category: Dressings & Sauces
 ---
 
 - 1 clove garlic, grated

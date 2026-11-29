@@ -1,6 +1,6 @@
 ---
 title: "Balsamic vinaigrette"
-category: Other
+category: Dressings & Sauces
 ---
 
 - 1 teaspoon grated fresh garlic

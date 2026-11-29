@@ -1,6 +1,6 @@
 ---
 title: "Vodka Pie Crust"
-category: Other
+category: Sweet
 ---
 
 - 2 1/2 cups (12.5 ounces) unbleached all purpose flour

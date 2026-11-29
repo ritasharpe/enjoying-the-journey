@@ -1,6 +1,6 @@
 ---
 title: "Glenda’s Caesar dressing"
-category: Other
+category: Dressings & Sauces
 ---
 
 - 4 cloves garlic, grated (more to taste)
