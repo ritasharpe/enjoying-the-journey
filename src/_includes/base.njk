@@ -3,6 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
   <title>{% if title and page.url != "/" %}{{ title }} · {{ site.title }}{% else %}{{ site.title }}{% endif %}</title>
   <meta name="description" content="{{ (description or (content | excerpt(30) if layout == 'post.njk' else site.description)) | replace('"', '&quot;') }}">
   <link rel="canonical" href="{{ page.url | absoluteUrl(site.url) }}">
