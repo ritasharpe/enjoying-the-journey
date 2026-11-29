@@ -1,6 +1,6 @@
 ---
 title: "Barbecue Sauce"
-category: Other
+category: Dressings & Sauces
 ---
 
 - 1 cup catsup*

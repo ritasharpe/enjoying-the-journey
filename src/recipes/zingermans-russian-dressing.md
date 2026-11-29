@@ -1,6 +1,6 @@
 ---
 title: "Zingerman’s Russian Dressing"
-category: Other
+category: Dressings & Sauces
 ---
 
 *(For Reuben sandwiches)*

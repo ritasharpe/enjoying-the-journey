@@ -1,6 +1,6 @@
 ---
 title: "Caramel Sauce"
-category: Other
+category: Dressings & Sauces
 ---
 
 - 1 1/2 cups sugar

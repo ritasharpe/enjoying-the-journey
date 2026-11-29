@@ -1,6 +1,6 @@
 ---
 title: "Immersion blender mayonnaise"
-category: Other
+category: Dressings & Sauces
 ---
 
 - 1 large egg
