@@ -50,7 +50,7 @@ Requires Node.js 20 or newer.
 ## Common tweaks
 
 - **Site address, tagline, email**: `src/_data/site.json`. Set `url` to the real domain once it is live
-  (it is used for the RSS feed and link previews) and `email` to show a "Reply to Rita by email" link.
+  (it is used for link previews) and `email` to show a "Reply to Rita by email" link.
 - **Colors and type**: the variables at the top of `src/static/style.css`.
 - **The bookshelf stripe** at the top of every page: the `.spines` rule in `style.css`.
 - **Posts per page** on the home page: `size:` in `src/index.njk`.
