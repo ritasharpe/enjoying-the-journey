@@ -1,5 +1,8 @@
 {
   "name": "enjoying-the-journey",
   "compatibility_date": "2026-10-27",
-  "assets": { "directory": "./_site", "not_found_handling": "404-page" }
+  // Static site: no server code, just the finished pages Eleventy writes to _site.
+  "assets": { "directory": "./_site", "not_found_handling": "404-page" },
+  // Lets Workers Builds make preview versions of pull requests, using the same settings as above.
+  "previews": {}
 }
