@@ -193,6 +193,16 @@ figure.photo figcaption { margin-top: .6rem; text-align: center; font-size: .95r
   .journey-posts { padding-left: 0; }
 }
 
+/* ---------------------------------------------------------------- in the kitchen */
+.recipe-group { margin: 0 0 2.5rem; }
+.recipe-group .year-heading { margin-top: 0; scroll-margin-top: 1rem; }
+.recipe-list { list-style: none; margin: 0; padding: 0; columns: 2 16rem; column-gap: 2.5rem; font-size: 1.05rem; }
+.recipe-list li { break-inside: avoid; padding: .35rem 0; border-top: 1px dotted var(--rule); }
+.recipe .post-body table { border-collapse: collapse; font-family: var(--sans); font-size: .9rem; display: block; overflow-x: auto; }
+.recipe .post-body th, .recipe .post-body td { padding: .4rem .7rem; border-bottom: 1px solid var(--rule); }
+.recipe .post-body th { text-align: left; }
+.recipe-back { margin-top: 3rem; font-family: var(--sans); font-size: .9rem; }
+
 /* ---------------------------------------------------------------- footer */
 .footer { border-top: 1px solid var(--rule); padding: 2rem 0 3rem; font-family: var(--sans); font-size: .85rem; color: var(--muted); }
 .footer p { margin: 0 0 .5rem; }

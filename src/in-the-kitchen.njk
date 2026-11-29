@@ -1,0 +1,29 @@
+---
+layout: base.njk
+title: In the Kitchen
+permalink: /in-the-kitchen/
+description: In the Kitchen with Rita Sharpe — family recipes, sorted by type.
+---
+{#- The order of the groups on this page. A recipe's "category:" line must match one of these. -#}
+{%- set groups = ["Savory", "Sweet", "Breads", "Appetizers & Snacks", "Other"] %}
+<header class="page-header">
+  <h1>In the Kitchen</h1>
+  <p class="page-lede">{{ collections.recipes.length }} family recipes, sorted by type.</p>
+</header>
+
+<nav class="year-jump" aria-label="Jump to a type of recipe">
+  {%- for g in groups %}<a href="#{{ g | slugify }}">{{ g }}</a>{% endfor %}
+</nav>
+
+{%- for g in groups %}
+<section class="recipe-group">
+  <h2 class="year-heading" id="{{ g | slugify }}">{{ g }}</h2>
+  <ul class="recipe-list">
+    {%- for r in collections.recipes | sort(false, false, "data.title") %}
+    {%- if r.data.category == g %}
+    <li><a href="{{ r.url }}">{{ r.data.title }}</a></li>
+    {%- endif %}
+    {%- endfor %}
+  </ul>
+</section>
+{%- endfor %}
