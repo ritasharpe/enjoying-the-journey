@@ -36,7 +36,7 @@
       <nav class="nav" aria-label="Main">
         <a href="/"{% if page.url == "/" %} aria-current="page"{% endif %}>Latest</a>
         <a href="/journeys/"{% if page.url == "/journeys/" %} aria-current="page"{% endif %}>Journeys</a>
-        <a href="/in-the-kitchen/"{% if page.url == "/in-the-kitchen/" %} aria-current="page"{% endif %}>In the Kitchen</a>
+        <a href="/in-the-kitchen/"{% if page.url.startsWith("/in-the-kitchen/") %} aria-current="page"{% endif %}>In the Kitchen</a>
         <a href="/about/"{% if page.url == "/about/" %} aria-current="page"{% endif %}>About</a>
       </nav>
     </div>
