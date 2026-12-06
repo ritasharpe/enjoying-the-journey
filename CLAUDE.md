@@ -17,9 +17,10 @@ Pages, which rebuilds automatically every time changes are pushed to GitHub.
 4. **Don't touch the machinery** (`eleventy.config.js`, `src/_includes/`, `src/static/`, `package.json`)
    unless she asks for a design or feature change. Posting never requires it.
 5. **Publish only when she says to — and always through a pull request.** Writing a post = creating a
-   file. When she says to publish, commit, push to a working branch (never straight to `main`) and open a
-   pull request on GitHub for her to review and merge herself. Give her the link. Keep doing this until
-   she says otherwise. The site updates a minute or two after she merges the pull request.
+   file. When she says to publish, commit and push to a working branch (never straight to `main`), then
+   give her a "create pull request" link. **Do not open the pull request yourself** — she opens the link,
+   clicks "Create pull request" herself, and then merges it herself. The site updates a minute or two
+   after she merges.
 
 ## How the site is organised
 
@@ -83,7 +84,7 @@ If it isn't, skip the preview — the live site is the preview; a mistake is fix
 
 ## Publishing
 
-Rita reviews and merges every change herself, so publishing always goes through a pull request:
+Rita reviews and merges every change herself, so publishing always goes through a pull request that she creates and merges herself:
 
 ```
 git checkout -b new-post-when-in-rome        # a working branch, never main
@@ -92,8 +93,17 @@ git commit -m "New post: When in Rome…"
 git push -u origin new-post-when-in-rome
 ```
 
-Then open a pull request on GitHub from that branch into `main`, and give Rita the link. She merges it
-herself with the "Merge pull request" button. Once it is merged, Cloudflare rebuilds the site; it is live
+Then **do not open the pull request yourself.** Give Rita a link that takes her to GitHub's "create pull
+request" page for that branch, with the title already filled in:
+
+```
+https://github.com/ritasharpe/enjoying-the-journey/compare/main...<branch>?expand=1&title=<title, URL-encoded>
+```
+
+Tell her the three clicks: **Create pull request**, then **Merge pull request**, then **Confirm merge**.
+If she makes more changes before merging, push them to the same branch — the same link still works (or,
+if she has already created the pull request, it updates automatically). Once it is merged, Cloudflare
+rebuilds the site; it is live
 in one to two minutes at the site address in `src/_data/site.json`. Tell Rita the address the new post
 will have.
 
