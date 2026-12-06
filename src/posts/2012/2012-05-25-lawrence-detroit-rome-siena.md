@@ -14,7 +14,7 @@ Frank picked up the latest copy of Nylon magazine, where Emily is an intern, and
 
 ![](/images/2012/lawrence-detroit-rome-siena/02-carolyn-nylon.jpg)
 
-The flight from Detroit to Rome was long (9 hours) but uneventful, and we arrived a little bleary eyed, but ready for adventure. We wound our way around the airport through immigration (but NOT baggage claim!) and tracked down our rental car, a nice little Peugot station wagon. With Frank driving and Randy acting as navigator, we were soon on the autostrada headed towards Siena.
+The flight from Detroit to Rome was long (9 hours) but uneventful, and we arrived a little bleary eyed, but ready for adventure. We wound our way around the airport through immigration (but NOT baggage claim!) and tracked down our rental car, a nice little Peugeot station wagon. With Frank driving and Randy acting as navigator, we were soon on the autostrada headed towards Siena.
 
 We scored a perfect "no door ding" parking place outside the city walls, loaded up our gear and hiked into the ancient city.
 
