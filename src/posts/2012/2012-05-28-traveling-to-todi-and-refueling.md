@@ -2,7 +2,6 @@
 title: "Traveling to Todi - and refueling!"
 date: "2012-05-28T04:37:00.001-07:00"
 blogger: "https://ritasharpe.blogspot.com/2012/05/traveling-to-todi-and-refueling.html"
-lostPhotos: 1
 ---
 
 Finding our way from the historical district of Siena to the main highway (headed in the RIGHT direction) proved to be a bit of a challenge at first, but with Frank manning the steering wheel, Randy manning the maps and Carolyn's eagle eyes spotting critical signs from the back seat, we were finally on our way to Todi.
