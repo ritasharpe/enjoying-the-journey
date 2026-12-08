@@ -2,7 +2,6 @@
 title: "Brigadoon"
 date: "2012-06-04T00:20:00.001-07:00"
 blogger: "https://ritasharpe.blogspot.com/2012/06/brigadoon.html"
-lostPhotos: 1
 ---
 
 It is Thursday morning and I am up early. I make my way to the kitchen and make a cup of tea, hopefully quietly enough not to wake the others, and head to the piazza to greet the day. The sun has just come up, and the valleys and dips in the surrounding countryside are still misty, the fields and houses slowly coming into view as the white veil evaporates.
