@@ -2,10 +2,9 @@
 title: "Meeting an Englishman....."
 date: "2012-06-04T00:24:00.001-07:00"
 blogger: "https://ritasharpe.blogspot.com/2012/06/meeting-englishman.html"
-lostPhotos: 1
 ---
 
-On Thursday, while exploring the southern part of Todi, I stopped to take a picture of a particularly beautiful home...
+On Thursday, while exploring the southern part of Todi, I stopped to take a picture of a particularly beautiful home.
 
 As I snapped the picture, I was surprised to hear someone say (in English!) "Yes, everyone takes pictures of that beautiful home, instead of this wreck of a place next door." And so we made the acquaintance of Kelvin, a gregarious British expatriate whose life story reads like a romance novel.
 
