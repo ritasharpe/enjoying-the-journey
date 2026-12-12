@@ -2,7 +2,6 @@
 title: "Journey to Positano"
 date: "2012-06-05T06:05:00.001-07:00"
 blogger: "https://ritasharpe.blogspot.com/2012/06/journey-to-positano.html"
-lostPhotos: 3
 ---
 
 Saturday morning we got up early to pack a final few items in our bags and start south for the next leg of our journey. It was an Italian holiday (they have many) and we had been warned that many gas stations and shops would be closed. With an estimated four hour drive ahead of us, and a deadline to return the car in Sorrento before the agency closed at 1:00 pm, we were all eager to get started.
