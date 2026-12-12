@@ -14,8 +14,8 @@ When we stopped outside a large cave (grotto) in the steep cliffs, Salvatore did
 
 The cave seemed pitch black as we approached from the bright sunshine, but once inside our eyes adjusted quickly. The grotto was approximately 40 feet wide, and the stalactites in the ceiling dripped water on us from 60 feet above. Looking back out of the opening, the sunlight turned the clear water emerald green - it was like I was floating inside a jewel!  I am sorry not to have photos - no waterproof camera - but the experience has been added to my personal "top-ten" list of things I have seen and done.
 
+![](/images/2012/day-on-water/02-swim-time.jpg)
+
 We got a lovely view of Amalfi from the water before more swim time - a lovely day on the water, indeed!
 
-![](/images/2012/day-on-water/02-amalfi-from-the-sea.jpg)
-
-![](/images/2012/day-on-water/03-swim-time.jpg)
+![](/images/2012/day-on-water/03-amalfi-from-the-sea.jpg)
