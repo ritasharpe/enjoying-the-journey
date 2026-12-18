@@ -3,3 +3,4 @@
 /:year/:month/:slug.html   /:year/:month/:slug/   301
 /search/*                  /journeys/             302
 /p/*                       /about/                302
+/page/*                    /journeys/             301
