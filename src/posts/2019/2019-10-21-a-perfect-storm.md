@@ -11,3 +11,5 @@ But every cloud, even those Italian clouds that refuse to go away, has a silver 
 ![](/images/2019/a-perfect-storm/01-73CC0A71-DAFF-43EE-A567-A948CA7D7F7B.jpg)
 
 Sometimes it takes a perfect storm to force us to stay home and take a break. Tomorrow, rested and revived, we move on to Milan!
+
+More to come...

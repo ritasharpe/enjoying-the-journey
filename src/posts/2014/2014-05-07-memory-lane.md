@@ -19,3 +19,5 @@ Imagine our surprise to find this beautiful complex where his old home was! The 
 We drove on to Montalcino for lunch, then wound our way through the beautiful countryside in our happy little Fiat, wandering our way back to Montepulciano. Here is a view of our home away from home as we approached:
 
 ![](/images/2014/memory-lane/04-image.jpg)
+
+More to come...

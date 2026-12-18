@@ -37,3 +37,5 @@ Bike rides, walking, sunshine, crashing waves - before long we had stretched out
 The promenade along the shore is lined with shops and restaurants, a literal window into the latest fashion trends in Italy. One fashion statement we have been seeing everywhere is the tight, short suit jacket on men. It is clearly all the rage here, but I think it makes the guys look like they are wearing their kid brother's clothes.
 
 ![](/images/2014/we-go-to-see-sea/08-image.jpg)
+
+More to come...

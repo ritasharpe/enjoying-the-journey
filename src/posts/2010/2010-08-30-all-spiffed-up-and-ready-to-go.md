@@ -7,3 +7,5 @@ blogger: "https://ritasharpe.blogspot.com/2010/08/all-spiffed-up-and-ready-to-go
 ![](/images/2010/all-spiffed-up-and-ready-to-go/01-IMG_2613.jpg)
 
 Spent the afternoon detailing the MINI in preparation for the trip. Gotta treat her right if she's going to get me to New York and back!
+
+More to come...

@@ -47,3 +47,5 @@ Home for naps, then back out to the shops in town for fresh bread, cheese, meat,
 ![](/images/2014/la-dolce-far-niente/09-image.jpg)
 
 La dolce far niente, indeed.
+
+More to come...

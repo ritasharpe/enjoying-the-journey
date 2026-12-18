@@ -11,3 +11,5 @@ On my second trip, my husband Randy joined me. It was a wonderful adventure, fil
 Both trips were profoundly fulfilling for me. I love the independence and autonomy of traveling alone. It makes me feel complete and confident as an individual, and helps me become more centered in myself. I also love traveling with my husband. It reinforces the partnership we have built and keeps our lives together new and fresh.
 
 So the lesson is, again, about balance. How lucky I am to be able to experience both!
+
+More to come...

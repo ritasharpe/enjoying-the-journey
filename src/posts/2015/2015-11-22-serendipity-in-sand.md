@@ -51,3 +51,5 @@ The subject for this round was "ballerina in a tutu", and the audience chose the
 With our brains carrying memories of whimsical, beautiful sculptures and our bellies full of food-truck seafood, we trekked the two miles back along the beach. Four miles of walking in the sand gave our feet something to complain about, so we dragged our beach chairs to the surf and cooled our toes while we sipped on cold drinks and watched rain clouds gather.
 
 It is the best kind of travel day when you wake up with no idea what you will do, then fall asleep at night totally, happily spent!
+
+More to come...

@@ -15,3 +15,5 @@ In less than an hour we reached the stop at the top of Positano. The town is bui
 Perhaps it was the early wake-up call, the traffic and exhaust fumes, or the holiday crowds on the beach, but I was feeling a bit of culture shock once we arrived at the shore. "Kansas, we are not in Todi anymore...."
 
 After a bit of exploring, we found a small outdoor restaurant at the end of the beach and unwound, sipping a glass of local wine and people-watching. The day was a bit long and nerve-wracking, but Positano is beautiful, and we are ready to see what this next week holds!
+
+More to come...

@@ -17,3 +17,5 @@ Travel on day one went flawlessly for the humans, slightly less so for luggage. 
 ![](/images/2018/and-now-for-something-completely/04-IMG_1085.jpg)
 
 I do not know how we will fare in this more prescribed way of travel - but if the sights and sounds of this evening are an omen - we will be just fine. May the beautiful full moon shine brightly on you wherever you are tonight.
+
+More to come...

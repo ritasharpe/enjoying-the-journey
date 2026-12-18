@@ -27,3 +27,5 @@ As we were walking back towards the restaurant, we came across this little red F
 Dinner more than made up for lunch - we were lucky to get a table on the covered porch, with just a bit of the ocean breeze blowing through. The “house wine” was French and only $5 a glass, and we split a lobster scampi caesar salad and garlic baked haddock entree (both as delicious as they sound) plus blueberry pie with walnut crust for dessert. We will remember that meal for a long time!
 
 We enjoyed the 10 minute walk back to our hotel - curious about the temporary flashing LED lights and silent ambulance waiting on the high school football field along the way. The reason soon became clear, as a helicopter flew VERY low over our hotel balcony and landed in the field. We then recalled that the hospital was just a few blocks away, and are hopeful that whomever was on that flight is now recovering nicely.
+
+More to come...

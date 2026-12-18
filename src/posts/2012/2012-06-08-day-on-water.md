@@ -19,3 +19,5 @@ The cave seemed pitch black as we approached from the bright sunshine, but once 
 We got a lovely view of Amalfi from the water before more swim time - a lovely day on the water, indeed!
 
 ![](/images/2012/day-on-water/03-amalfi-from-the-sea.jpg)
+
+More to come...

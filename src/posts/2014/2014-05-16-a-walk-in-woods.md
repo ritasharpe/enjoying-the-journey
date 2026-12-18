@@ -29,3 +29,5 @@ There were also these stone buildings along the route, which contain gravel pits
 The brick and stone-lined stream continues through the city, and there are spigots in most of the squares where residents fill their bottles with mountain water. We have done a comparison, and although the city-supplied water in the plumbing system is safe and clean, the water from the mountains does taste much better.
 
 ![](/images/2014/a-walk-in-woods/07-image.jpg)
+
+More to come...

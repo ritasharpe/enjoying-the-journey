@@ -61,3 +61,5 @@ Despite the distance across, I could easily hear his whistle when he wanted my a
 The sunsets have been elusive, as cloud cover seems to creep in just before the pivotal moment. But this evening, perhaps as reward for slowing down today and soaking up what this little corner of paradise has to offer, we are treated to a show. Perfect bookend for a perfect day.
 
 ![](/images/2018/sunrise-sunset/14-IMG_2174.jpg)
+
+More to come...

@@ -32,3 +32,5 @@ Once at the bottom of town we enjoyed a quick swim, then lay on the pebbly beach
 We walked to a nearby cafe for dinner, then down the hill to the seaside to check out the nightlife and enjoy a gelato.  So hard to choose!
 
 ![](/images/2012/not-bad-for-tuesday/07-gelato.jpg)
+
+More to come...

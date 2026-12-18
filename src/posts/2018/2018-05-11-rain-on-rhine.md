@@ -29,3 +29,5 @@ The views from the castle were amazing, and it was easy to see how this high van
 ![](/images/2018/rain-on-rhine/06-IMG_1762.jpg)
 
 We met back up with the ship in Koblenz, and enjoyed a special evening presented by the ship’s crew with German costumes, food and music. And yes, we even took a turn or two around the dance floor when the polka music started. Ein Prosit!
+
+More to come...

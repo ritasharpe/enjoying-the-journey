@@ -35,3 +35,5 @@ We passed through several stone hallways to a large salon with a high arched cei
 "In case I forget to tell you, I had a really good time tonight....."
 
 The program included works from Mozart, Schubert, Hayden and Beethoven. The brothers had clearly been playing together for many years, perfectly coordinating the phrasing despite facing in opposite directions, echoing musical motifs back and forth between the piano and violin, and occasionally sharing the same small smile when they reached what I imagine was a favorite portion of the piece. The large windows of the salon were open to the night and a cool breeze drifted across our group. Just outside the windows were acres of beautiful gardens planted among the ruins of the villa and 1000 feet below us the Mediterranean reflected the moonlight. The evening was an unforgettable experience blending family, friends, music, history and natural beauty.
+
+More to come...

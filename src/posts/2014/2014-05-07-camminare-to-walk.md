@@ -23,3 +23,5 @@ And as comic relief, here is a common sign around the streets of Montepulciano. 
 Good advice, indeed.
 
 ![](/images/2014/camminare-to-walk/07-image.jpg)
+
+More to come...

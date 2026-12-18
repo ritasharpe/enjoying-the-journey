@@ -27,3 +27,5 @@ With the sun dropping lower in the sky we headed back to our hotel and dinner, b
 ![](/images/2014/turning-cart-towards-home/04-image.jpg)
 
 And today we tackle the logistics of getting our horse and cart back to the stable. As the sun sets on our latest adventure, I thank you for following along. I hope you find reward in your journeys, be they across the street or across the world.
+
+More to come...

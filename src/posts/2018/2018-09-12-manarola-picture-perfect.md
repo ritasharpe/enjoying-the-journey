@@ -45,3 +45,5 @@ As we walked through town we saw many of these large baskets, full of grapes, or
 Still not ready to turn in, Randy and I walked down the hill after sunset seeking a bite to eat. We found a “take-away pasta” shop and grabbed a bottle of local wine, gnocchi with walnut pesto and ravioli with sage butter to enjoy on our balcony before turning in. I love the irony of Italian food in a Chinese take out box; kind of like meeting an Italian winemaker named Pierre! Long days, long hike, lovely view and full bellies - we will sleep well tonight!
 
 ![](/images/2018/manarola-picture-perfect/11-IMG_2124.jpg)
+
+More to come...

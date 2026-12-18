@@ -29,3 +29,5 @@ After lunch we decided that to truly experience Lucca, we needed bicycles, so we
 We decided to take a quick spin around the city wall before dinner, and it was beautiful and great fun to be seeing the sights from a new vantage point. (My apologies for the angle of this picture; it's true that you never forget how to ride a bike, but I have not quite mastered riding a bike and taking a photo at the same time!)
 
 ![](/images/2014/in-sella-una-bicicletta/05-image.jpg)
+
+More to come...

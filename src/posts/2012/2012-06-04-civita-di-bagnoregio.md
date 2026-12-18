@@ -13,3 +13,5 @@ When we first saw the city, the castle built on the mountain in Fantasia or Tran
 The bridge is as steep and long as it looks in the picture, but worth every step! Once inside the city, there are Etruscan ruins of buildings that have fallen off the edge as the cliff erodes, and as always the piazzas, doorways and porches were adorned with beautiful plants and flowers.
 
 We neared the end of town, where a very elderly woman sitting on a low garden wall beckoned to us and said (we think) in Italian "Go this way to see a beautiful view and gardens", gesturing down a narrow side lane. We did as she suggested, and the view was truly beautiful. It was not until we passed back by her that we noticed she was also gesturing to the small pile of coins in her lap, clearly expecting us to add to it. Of course we obliged her, always ready to encourage entrepreneurs!
+
+More to come...

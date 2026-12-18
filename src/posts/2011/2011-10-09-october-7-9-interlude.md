@@ -45,3 +45,5 @@ I wandered back to my little home away from home and had an absolutely decadent 
 ![](/images/2011/october-7-9-interlude/08-IMG_0435.jpg)
 
 Sunday I will take the MINI on a meandering route back to Nyack, hoping to see more of this beautiful area.
+
+More to come...

@@ -25,3 +25,5 @@ Up early this morning (Sunday) I took my coffee to the tiny piazza on top of the
 ![](/images/2014/chianti-to-montepulciano/05-image.jpg)
 
 It is cool and cloudy, with a bit of a breeze, and there is not another soul in sight. A pair of owls call to each other in the tree tops, then from somewhere in the city behind me, church bells begin to sound. I am filled with gratitude and peace. Happy Sunday to all!
+
+More to come...

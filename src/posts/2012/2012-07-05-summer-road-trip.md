@@ -35,3 +35,5 @@ We had mentioned to Katie that Savannah was our next stop, and on the morning of
 ![](/images/2012/summer-road-trip/06-IMG_0125.jpg)
 
 More celebrity to follow, we got our picture taken for Savannah magazine while at the book signing. There is just no traveling incognito for us, I guess!
+
+More to come...

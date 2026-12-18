@@ -33,3 +33,5 @@ Dinner was nice and as usual (yawn) the absolute best tuscan meal i've ever had.
 ![](/images/2014/guest-writer-randy-and-is-it-day-9/05-image.jpg)
 
 For dessert, we "Skyped" daughter Abby with Mike, Jack and Raleigh for about an hour. Actually, more fun than anything else today.
+
+More to come...

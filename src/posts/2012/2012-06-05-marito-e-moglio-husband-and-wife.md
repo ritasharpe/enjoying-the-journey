@@ -11,3 +11,5 @@ A very intimate wedding ceremony followed. The steep cliffs and Mediterranean pr
 It was interesting that most of the nuptials took place with the group seated around the table. The groom waved to us before and after the ceremony and didn't seem to mind the additional guests.
 
 In the evening we toasted the happy couple (long since gone) with a glass of prosecco, reflecting on how fitting it was for the four of us on vacation celebrating an anniversary and a honeymoon to witness such a happy event.
+
+More to come...

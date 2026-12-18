@@ -33,3 +33,5 @@ OK, off the soapbox, and out of the museum to Lincoln Park, where we plotted our
 ![](/images/2011/reflection-and-optimism/06-IMG_0312.jpg)
 
 We continued east, stopping in Champaign/Urbana Illinois for the night. Urbana is a college town much like Lawrence, with a quaint historic downtown area where we had a nice dinner at the Courier Cafe. Almost felt like home.
+
+More to come...
