@@ -27,3 +27,5 @@ The day had been full of lovely, (and slightly rainy) picturesque drives, and we
 After considering our options, we jumped onto the interstate, Randy pointed the car east, and I fired up the computer with internet cell-phone card and we multi-tasked. And that is how we found ourselves in Portsmouth, New Hampshire, eating a late dinner of whole lobster and salad. And we used those lemons, not for lemonade, but on that tasty crustacean.
 
 A long day in the car, yes, but it was full of gorgeous views, fun drives, and lots of discoveries. And I conquered several “new” states - Vermont, New Hampshire and Maine!
+
+More to come...

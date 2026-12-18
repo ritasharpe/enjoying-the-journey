@@ -29,3 +29,5 @@ We bid “arrivederci” to our wonderful guide for the past two days, Francesca
 Back in the city, we stopped at an outdoor paninoteca for a sandwich and Campari soda, then nap time to recharge our batteries!
 
 ![](/images/2019/night-and-day/07-20D1C781-CA4A-4C23-825F-CE4BF013C0C6.jpg)
+
+More to come...

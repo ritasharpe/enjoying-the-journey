@@ -31,3 +31,5 @@ Como itself is a lovely town, boasting not only a beautiful shoreline, but a dra
 We took the “fast” shuttle back to Bellagio, and retraced our drive to Onno, marveling at the narrow road and the engineers who found a way to build it between the steep mountain and the lake. We also marveled at how we avoided losing a rear view mirror to oncoming traffic!
 
 ![](/images/2019/onno-di-como/07-D5D1950D-1FBE-4DE7-87F7-E834DBD416B9.jpg)
+
+More to come...

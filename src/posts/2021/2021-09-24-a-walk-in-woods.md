@@ -25,3 +25,5 @@ After a stop at the Agrival shop to buy some hazelnut products (both sweet and s
 Back in Alba, we enjoyed a quick lunch on the terrace, a nap, a walk around town and an early, light dinner. A welcome, slower pace for the day.
 
 ![](/images/2021/a-walk-in-woods/06-81C31491-B9F7-4CC8-96A8-1EE41E3D7739.jpg)
+
+More to come...

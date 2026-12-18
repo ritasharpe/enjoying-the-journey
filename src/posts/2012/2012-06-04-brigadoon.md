@@ -9,3 +9,5 @@ It is Thursday morning and I am up early. I make my way to the kitchen and make 
 It reminds me of the myth of an ancient city in Scotland that is shrouded in mist except for once every hundred years, when the fog lifts and the residents come to life for a day. There was a popular musical many years ago, "Brigadoon", that told the story of two travelers who happen upon the city on one of its rare days of liberation from the mist. At the end of the day, the friends parted. One left to return to his modern life, the other fell in love with the city (and one of its inhabitants) and chose to stay.
 
 It may not be my destiny to stay here in Todi for the next hundred years, but on this beautiful, misty morning I am not quite certain which choice I would make, should this be my Brigadoon.
+
+More to come...

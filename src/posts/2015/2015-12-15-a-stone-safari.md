@@ -45,3 +45,5 @@ We later saw the original reciprocating-saw cutter (still in use, but slower) wi
 ![](/images/2015/a-stone-safari/09-IMG_6894.jpg)
 
 It was dark by the time we got back to Lawrence, so we unloaded the truck by flashlight, then bid Keith a grateful "good night". Overall I would deem my first "stone safari" a smashing success!
+
+More to come...

@@ -29,3 +29,5 @@ We returned to Alba at dusk. Tonight is our last night here, so dinner was a col
 Yes, that is chicken soup with leftover mushroom tajarin pasta. And yes, I used the bones from yesterday’s chicken to make stock from scratch. And yes, I am on vacation. Stop rolling your eyes.
 
 Tonight we start to pack things up, a task made easier by sipping cold bubbles aged in a “cathedral”.
+
+More to come...

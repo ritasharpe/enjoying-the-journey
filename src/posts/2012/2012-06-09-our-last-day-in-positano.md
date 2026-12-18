@@ -26,3 +26,5 @@ And a few pictures of my food-prep efforts:
 and the result (well, the first course, anyway, by the time we got to the pagro it was dark....)
 
 As we ate baby clams and sipped a Sagrantino from Montefalco, watching the sunset, a cruise ship sailed into view. We were unanimous in our sympathy for its passengers and their inferior vacation.
+
+More to come...

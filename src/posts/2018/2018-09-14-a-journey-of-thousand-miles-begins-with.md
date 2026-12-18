@@ -43,3 +43,5 @@ We took the train again to the Southernmost city, Riomaggiore, where we did a bi
 ![](/images/2018/a-journey-of-thousand-miles-begins-with/12-IMG_1542.jpg)
 
 A quick stop at the market for the fixings for a light dinner and we tucked our tired bodies into bed, set to dream about stunning views of the Mediterranean.
+
+More to come...

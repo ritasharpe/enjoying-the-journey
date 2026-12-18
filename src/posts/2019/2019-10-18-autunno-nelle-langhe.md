@@ -59,3 +59,5 @@ Rain is again in the forecast, and as the afternoon passed, we could see the clo
 We did our best to stay out of their way, eventually returning to Alba for a lovely, late dinner out. After dinner, we walked the quiet streets, winding our way back to the main piazza and the silent, beautiful Cathedrale di San Lorenzo. A perfect autumn day.
 
 ![](/images/2019/autunno-nelle-langhe/16-615C44FE-8850-4690-84AF-3B25B5F67021.jpg)
+
+More to come...

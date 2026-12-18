@@ -27,3 +27,5 @@ Our next stop was Pienza, a smaller nearby town famous for pecorino cheese.
 ![](/images/2018/a-tale-of-two-cities-apologies-to/06-IMG_2672.jpg)
 
 We placed our annual order for cheese to be delivered to the U.S. (a lesson learned after too many trips home lugging cheese in our carry on luggage!) and headed for home.
+
+More to come...

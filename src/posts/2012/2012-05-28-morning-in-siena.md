@@ -19,3 +19,5 @@ Happy to be on top of the world!
 ![](/images/2012/morning-in-siena/02-top-of-the-world.jpg)
 
 By the time we descended from the arch and toured the rest of the museum it was noon and time to leave Siena for Todi - our next adventure!
+
+More to come...

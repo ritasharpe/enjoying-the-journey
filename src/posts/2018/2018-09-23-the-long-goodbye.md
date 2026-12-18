@@ -63,3 +63,5 @@ As our final goodbye to the city, we shared a leisurely dinner at the restaurant
 A perfect way to say goodbye to Orvieto, and sadly, to our traveling companions. We all head to Rome on Sunday, but then part ways, as Kathy and Doug will be going home while we will stay for a few more days. Thanks for a great trip, friends!
 
 ![](/images/2018/the-long-goodbye/17-IMG_2787.jpg)
+
+More to come...

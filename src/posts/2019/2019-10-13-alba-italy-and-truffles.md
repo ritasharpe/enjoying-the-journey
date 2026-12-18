@@ -43,3 +43,5 @@ Somehow after wine and in the fog we found our way back to Alba. On Sunday night
 What a meal - everything but the guy sitting across the table from me came from a radius of just a few kilometers, and by cooking at home I got us back on budget!
 
 ![](/images/2019/alba-italy-and-truffles/10-D4BCCABB-7BDC-456E-9FF4-54BB8C4A35A7.jpg)
+
+More to come...

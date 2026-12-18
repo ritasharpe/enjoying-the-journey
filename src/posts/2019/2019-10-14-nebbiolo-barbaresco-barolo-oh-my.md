@@ -35,3 +35,5 @@ The Nebbiolo grape is the root of much of the wine here in Langhe. Fresh, unoake
 Our last stop was in the tiny city of La Morra, which offered an amazing panoramic view of the Langhe valley, and if you look closely, the crews picking grapes across the landscape.
 
 ![](/images/2019/nebbiolo-barbaresco-barolo-oh-my/08-34CECD89-2C3E-4747-B4EB-9E6942CB7BB7.jpg)
+
+More to come...

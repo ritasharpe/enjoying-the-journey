@@ -85,3 +85,5 @@ An afternoon stroll led to a small side street that was lined with a local artis
 ![](/images/2018/choose-your-own-adventure/16-IMG_2215.jpg)
 
 We rejoined our traveling companions for a fantastic dinner of pizza and wine, with lively conversation as we traded stories of our adventures of the day.
+
+More to come...

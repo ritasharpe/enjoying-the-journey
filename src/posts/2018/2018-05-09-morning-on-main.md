@@ -29,3 +29,5 @@ The view from the castle ruins was well worth the climb!
 As we have walked the streets of these German towns we sometimes see small brass engraved plates set among the cobblestones. They are called stolpersteine (stumbling stones) and are the work of a German artist, Gunter Demnig. The majority serve as a personal memorial for a Jew who lost his or her life during Hitler’s persecution. They are placed at the person’s last chosen residence and list their name and life dates. They continue to be added as families research and discover their ancestor’s history and currently there are more than 67,000 of these placed in 22 countries. I find myself looking for them as we walk and hope that my quiet moment of reflection as I read the name inscribed honors the Talmud saying that inspired Demnig - “A person is only forgotten when his or her name is forgotten.”
 
 ![](/images/2018/morning-on-main/07-IMG_1305.jpg)
+
+More to come...

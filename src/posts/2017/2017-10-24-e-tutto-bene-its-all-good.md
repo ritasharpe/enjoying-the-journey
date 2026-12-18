@@ -29,3 +29,5 @@ Travel back to Kansas went very smoothly (the olive oil made it, too!), perhaps 
 Why Italy? The beautiful landscape, respect for the earth, lovely people, art, history, amazing food and wine. So many reasons, and new ones discovered each time we visit. But perhaps most of all because in Italy we seem to come back to "us". Which is the best reason of all.
 
 ![](/images/2017/e-tutto-bene-its-all-good/05-IMG_0728.jpg)
+
+More to come...

@@ -25,3 +25,5 @@ We walked back to our apartment at the bottom of the hill, just inside the city 
 ![](/images/2012/sunday-day-of-rest/05-at-the-wall.jpg)
 
 At any time one may see an old man sitting alone in the sun at the picnic table, children running in circles along the wall or a multigenerational group of women gathered in the corner solving the problems of the world. It has become one of our favorite places.
+
+More to come...

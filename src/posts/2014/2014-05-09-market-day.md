@@ -39,3 +39,5 @@ And the city walls behind us
 ![](/images/2014/market-day/09-image.jpg)
 
 The rest of the day was action-packed, including more wandering around town and naps. I indulged in some culinary therapy for dinner, combining our purchases from the market with odds and ends in the fridge. No pictures to share but our meal started with arugula and baby lettuce salad dressed with fresh lemon and olive oil, sauteed baby artichokes in olive oil over toasted bread, and a ragu made with wild boar and chicken over the local pici pasta. Stuffed to the gills, we wandered out again into the moonlit city for a stroll.
+
+More to come...

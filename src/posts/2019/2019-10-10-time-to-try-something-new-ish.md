@@ -33,3 +33,5 @@ We also walked to the Mole Antonelliana, a structure originally intended as a Je
 The 360 degree view from the platform of Turin was beautiful, and impressed upon us just how big this city is!
 
 ![](/images/2019/time-to-try-something-new-ish/06-AB433E97-E3E2-4DF3-8082-B2467787C82C.jpg)
+
+More to come...

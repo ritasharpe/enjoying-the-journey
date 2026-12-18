@@ -17,3 +17,5 @@ We've all heard the expression: "As you sow, so shall you reap"(or something lik
 Sleeping in, coffee on the screened in porch, alternately lounging on beach chairs and swimming in the ocean, a leisurely lunch, fruity rum drinks on the beach. Not much fodder for a blog entry, but still an excellent day!
 
 ![](/images/2015/today-we-reap/03-IMG_6769.jpg)
+
+More to come...

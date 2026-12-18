@@ -21,3 +21,5 @@ It is Sunday in Nuremberg. We have elected to skip the organized tours and activ
 Happy Sunday to all. Enjoy.
 
 ![](/images/2018/a-day-of-rest/07-IMG_1262.jpg)
+
+More to come...

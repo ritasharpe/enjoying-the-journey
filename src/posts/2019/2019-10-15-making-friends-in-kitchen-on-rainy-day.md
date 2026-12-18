@@ -53,3 +53,5 @@ I later found him mentioned in several race results for the 24 Hrs of Nurburgrin
 ![](/images/2019/making-friends-in-kitchen-on-rainy-day/11-1DD59169-0855-4FBF-8774-68321D50993F.jpg)
 
 We related racing stories, causing me to miss some of the finer points of Piedmont cooking techniques (which Rita fully absorbed.) I also got a brief look at his 1980’s Lotus Super 7 during a tour of the grounds. It was a nice surprise to meet a couple with so many comment interests!
+
+More to come...
