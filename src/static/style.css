@@ -242,9 +242,12 @@ body.lb-open { overflow: hidden; }
 .photo-grid figure.photo figcaption { font-size: .85rem; margin-top: .4rem; }
 @media (max-width: 40rem) { .photo-grid { grid-template-columns: repeat(2, 1fr); gap: .75rem; } }
 
-/* Pocket wisdom: notebook entries, one after another, separated by a thin line. */
-.wisdom { margin-top: 2.5rem; }
-.wisdom .entry { padding: 1.6rem 0; border-top: 1px solid var(--rule); }
+/* Pocket wisdom: an italic introduction with a short gold rule under it, then the notebook entries, one after another, separated by a line. */
+.wisdom-intro { font-style: italic; font-size: 1.12rem; line-height: 1.7; color: var(--ink-soft); }
+.wisdom-intro p { margin: 0; }
+.wisdom-intro::after { content: ""; display: block; width: 4rem; height: 3px; background: var(--gold); border-radius: 2px; margin: 2.6rem 0 0; }
+.wisdom { margin-top: 3rem; }
+.wisdom .entry { padding: 1.6rem 0; border-top: 1.5px solid var(--rule-strong); }
 .wisdom .entry:first-child { border-top: 0; padding-top: 0; }
 .wisdom .entry ul { margin: .4em 0 0; }
 .wisdom .entry p + ul { margin-top: .4em; }
