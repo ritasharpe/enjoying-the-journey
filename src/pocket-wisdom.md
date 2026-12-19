@@ -1327,10 +1327,7 @@ Notice the people who bring out your favorite version of yourself
 
 </div>
 
-<div class="entry boxed">
-<div class="pages">
-
-<div class="page">
+<div class="entry">
 
 The audacity to become a forest
 after being raised to think your
@@ -1346,9 +1343,6 @@ dreaming of becoming furniture
 they grow aching for the skies
 to pluck the clouds with their branches
 
-</div>
-<div class="page">
-
 One day I realized
 that the forest was never
 measured by how much of itself
@@ -1357,9 +1351,6 @@ Only by how fearlessly
 it kept growing toward the
 light
 
-</div>
-
-</div>
 <p class="by">— KE</p>
 
 </div>
