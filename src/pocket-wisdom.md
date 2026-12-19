@@ -164,7 +164,7 @@ Blood dreams - instinct, memory, soul, feral.
 
 <div class="entry">
 
-It is not excessive outflow that damages an artist so much as inflow. You need time and space to metabolize your impressions.
+It is not excessive outflow that damages an artist so much as excessive inflow. You need time and space to metabolize your impressions.
 
 </div>
 
