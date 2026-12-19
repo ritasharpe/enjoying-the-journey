@@ -8,3 +8,31 @@ description: In the Studio with Rita Sharpe.
 ## Quilts
 
 ## Watercolor
+
+![](/images/studio/watercolor/01-stag-with-pinecone.jpg)
+
+![](/images/studio/watercolor/02-school-of-fish.jpg)
+
+![](/images/studio/watercolor/03-coneflower-card.jpg)
+
+![](/images/studio/watercolor/04-lighthouse-sunset.jpg)
+
+![](/images/studio/watercolor/05-wall-of-paintings.jpg)
+
+![](/images/studio/watercolor/06-cypress-sunset.jpg)
+
+![](/images/studio/watercolor/07-painted-box.jpg)
+
+![](/images/studio/watercolor/08-garden-arch.jpg)
+
+![](/images/studio/watercolor/09-flower-boat.jpg)
+
+![](/images/studio/watercolor/10-snowy-christmas-tree.jpg)
+
+![](/images/studio/watercolor/11-bird-in-santa-hat.jpg)
+
+![](/images/studio/watercolor/12-robins-nest.jpg)
+
+![](/images/studio/watercolor/13-hummingbird.jpg)
+
+![](/images/studio/watercolor/14-michaelmas-daisy.jpg)
