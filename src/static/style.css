@@ -242,15 +242,10 @@ body.lb-open { overflow: hidden; }
 .photo-grid figure.photo figcaption { font-size: .85rem; margin-top: .4rem; }
 @media (max-width: 40rem) { .photo-grid { grid-template-columns: repeat(2, 1fr); gap: .75rem; } }
 
-/* Pocket wisdom: notebook entries, one after another, separated by a thin line.
-   An entry with class "boxed" (a two-page entry in the notebook) gets a dashed frame, its two pages side by side. */
+/* Pocket wisdom: notebook entries, one after another, separated by a thin line. */
 .wisdom { margin-top: 2.5rem; }
 .wisdom .entry { padding: 1.6rem 0; border-top: 1px solid var(--rule); }
 .wisdom .entry:first-child { border-top: 0; padding-top: 0; }
 .wisdom .entry ul { margin: .4em 0 0; }
 .wisdom .entry p + ul { margin-top: .4em; }
 .wisdom .by { margin-top: .6em; text-align: right; font-style: italic; color: var(--muted); }
-.wisdom .entry.boxed { border: 2px dashed var(--gold); border-radius: var(--radius); padding: 1.6rem 1.75rem; margin: 1.6rem 0; }
-.wisdom .entry.boxed + .entry { border-top: 0; }
-.wisdom .boxed .pages { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; align-items: center; }
-@media (max-width: 40rem) { .wisdom .boxed .pages { grid-template-columns: 1fr; gap: 1.25em; } }
