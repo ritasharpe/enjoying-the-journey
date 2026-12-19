@@ -233,3 +233,11 @@ body.lb-open { overflow: hidden; }
   html { scroll-behavior: auto; }
   .card-photo img { transition: none; }
 }
+
+/* A grid of small photos (used on In the Studio): wrap the photo lines in <div class="photo-grid"> … </div>.
+   Thumbnails are cropped square; clicking one opens the whole photo in the lightbox. */
+.photo-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin: 1.5em 0 2.5em; align-items: start; }
+.photo-grid figure.photo { margin: 0; }
+.photo-grid figure.photo img { aspect-ratio: 1; object-fit: cover; }
+.photo-grid figure.photo figcaption { font-size: .85rem; margin-top: .4rem; }
+@media (max-width: 40rem) { .photo-grid { grid-template-columns: repeat(2, 1fr); gap: .75rem; } }
