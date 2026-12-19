@@ -7,6 +7,8 @@ description: In the Studio with Rita Sharpe.
 
 ## Quilts
 
+<div class="photo-grid">
+
 ![](/images/studio/quilts/01-sports-squares.jpg)
 
 ![](/images/studio/quilts/02-bright-blocks.jpg)
@@ -25,7 +27,11 @@ description: In the Studio with Rita Sharpe.
 
 ![](/images/studio/quilts/09-t-shirt-quilt.jpg)
 
+</div>
+
 ## Watercolor
+
+<div class="photo-grid">
 
 ![](/images/studio/watercolor/01-stag-with-pinecone.jpg)
 
@@ -54,3 +60,5 @@ description: In the Studio with Rita Sharpe.
 ![](/images/studio/watercolor/13-hummingbird.jpg)
 
 ![](/images/studio/watercolor/14-michaelmas-daisy.jpg)
+
+</div>
