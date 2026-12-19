@@ -11,6 +11,13 @@ description: In the Kitchen with Rita Sharpe — family recipes, sorted by type.
   <p class="page-lede">{{ collections.recipes.length }} family recipes, sorted by type.</p>
 </header>
 
+<div class="post-body">
+  <blockquote>
+    <p>“You gather together the fruits of the earth on the altar of your kitchen counter, baking not a blackberry pie, but a benediction, invoking an unspoken blessing for those who will partake of your love offering.”</p>
+    <p>— Sarah Ban Breathnach</p>
+  </blockquote>
+</div>
+
 <nav class="year-jump" aria-label="Jump to a type of recipe">
   {%- for g in groups %}<a href="#{{ g | slugify }}">{{ g }}</a>{% endfor %}
 </nav>
