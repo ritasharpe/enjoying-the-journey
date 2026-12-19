@@ -252,3 +252,6 @@ body.lb-open { overflow: hidden; }
 .wisdom .entry ul { margin: .4em 0 0; }
 .wisdom .entry p + ul { margin-top: .4em; }
 .wisdom .by { margin-top: .6em; text-align: right; font-style: italic; color: var(--muted); }
+
+/* Journeys: the introduction is italic, matching the introductions on the other pages. */
+.journeys-intro p { font-style: italic; font-size: 1.12rem; line-height: 1.7; color: var(--ink-soft); }
