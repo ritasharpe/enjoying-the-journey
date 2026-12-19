@@ -7,6 +7,24 @@ description: In the Studio with Rita Sharpe.
 
 ## Quilts
 
+![](/images/studio/quilts/01-sports-squares.jpg)
+
+![](/images/studio/quilts/02-bright-blocks.jpg)
+
+![](/images/studio/quilts/03-cathedral-windows.jpg)
+
+![](/images/studio/quilts/04-tuscan-landscape.jpg)
+
+![](/images/studio/quilts/05-gray-circles.jpg)
+
+![](/images/studio/quilts/06-baby-clothes.jpg)
+
+![](/images/studio/quilts/07-flowers-on-gray.jpg)
+
+![](/images/studio/quilts/08-ocean-fish-blocks.jpg)
+
+![](/images/studio/quilts/09-t-shirt-quilt.jpg)
+
 ## Watercolor
 
 ![](/images/studio/watercolor/01-stag-with-pinecone.jpg)
