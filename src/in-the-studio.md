@@ -5,4 +5,6 @@ permalink: /in-the-studio/
 description: In the Studio with Rita Sharpe.
 ---
 
-Under construction
+## Quilts
+
+## Watercolor
