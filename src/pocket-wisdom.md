@@ -837,14 +837,6 @@ Wait, for now. Distrust everything if you have to. But trust the hours. Haven't 
 
 <div class="entry">
 
-Those who love us see us with their hearts, and attribute qualities to us beyond those we really have. And those who don't want to love us will never be satisfied with all our efforts.
-
-<p class="by">— Frida Kahlo</p>
-
-</div>
-
-<div class="entry">
-
 "Do your little bit of good where you are & it's those little bits of good put together that overwhelm the world"
 
 <p class="by">— Desmond Tutu</p>
