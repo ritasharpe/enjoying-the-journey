@@ -401,7 +401,7 @@ The greatest desire of love is to find an answering love.
 Heaven sits on my shoulder all day, a sparrow, waiting to be set free.
 My mouth can change the world
 
-<p class="by">— Lizzel Graham</p>
+<p class="by">— Liezel Graham</p>
 
 </div>
 
@@ -967,7 +967,7 @@ Some of the best days of my life haven't happened yet.
 
 Maybe this chapter of your life isn't about "becoming" anything. Maybe it is about slowly unbecoming all the things which no longer align with you and settling peacefully into the arms of your authentic self.
 
-<p class="by">— Hazel Satwa</p>
+<p class="by">— Hazel Satija</p>
 
 </div>
 
@@ -1232,7 +1232,7 @@ A few deep breaths.
 After a while, you realize,
 this is a very good life.
 
-<p class="by">— Tapner Kearby</p>
+<p class="by">— Topher Kearby</p>
 
 </div>
 
