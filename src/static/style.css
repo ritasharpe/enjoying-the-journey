@@ -203,6 +203,22 @@ figure.photo figcaption { margin-top: .6rem; text-align: center; font-size: .95r
 .recipe .post-body th { text-align: left; }
 .recipe-back { margin-top: 3rem; font-family: var(--sans); font-size: .9rem; }
 
+.recipe-print { margin-top: .4rem; padding: .4rem 1rem; border: 1px solid var(--rule-strong); border-radius: 999px; background: transparent; color: var(--ink-soft); font-family: var(--sans); font-size: .85rem; cursor: pointer; }
+.recipe-print:hover { border-color: var(--gold); background: var(--gold-soft); color: var(--ink); }
+/* On paper: only the recipe's title and text. */
+@media print {
+  body:has(.recipe) > :not(main), .recipe .post-journey, .recipe-print, .recipe-back { display: none !important; }
+  body:has(.recipe) { background: #fff; color: #000; font-size: 11pt; line-height: 1.45; }
+  body:has(.recipe) main { max-width: none; padding: 0; }
+  .recipe { padding: .75in; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+  .recipe .page-header { margin-bottom: 1rem; }
+  .recipe .page-header h1 { font-size: 22pt; }
+  .recipe .post-body > * + *, .recipe .post-body p + p { margin-top: .8em; }
+  .recipe .post-body li + li { margin-top: .1em; }
+  .recipe .post-body li, .recipe .post-body tr { break-inside: avoid; }
+  .recipe .post-body h2, .recipe .post-body h3 { break-after: avoid; }
+}
+
 /* ---------------------------------------------------------------- footer */
 .footer { border-top: 1px solid var(--rule); padding: 2rem 0 3rem; font-family: var(--sans); font-size: .85rem; color: var(--muted); }
 .footer p { margin: 0 0 .5rem; }

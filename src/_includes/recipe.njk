@@ -5,9 +5,22 @@ layout: base.njk
   <header class="page-header">
     <p class="post-journey"><a href="/in-the-kitchen/">In the Kitchen</a> <span aria-hidden="true">·</span> <a href="/in-the-kitchen/#{{ category | slugify }}">{{ category }}</a></p>
     <h1>{{ title }}</h1>
+    <button class="recipe-print" type="button">Print recipe</button>
   </header>
   <div class="post-body">
     {{ content | safe }}
   </div>
   <p class="recipe-back"><a href="/in-the-kitchen/">← All recipes</a></p>
 </article>
+{# Printing: a zero page margin leaves browsers no room for their own header and footer (site name, web address,
+   date). The white space around the printed recipe comes from the print rules in style.css instead. #}
+<style>@page { margin: 0; }</style>
+<script>
+  (function () {
+    // While printing, the page is called just by the recipe's name (also the suggested name for "Save as PDF").
+    const fullTitle = document.title;
+    window.addEventListener("beforeprint", () => { document.title = document.querySelector(".recipe h1").textContent; });
+    window.addEventListener("afterprint", () => { document.title = fullTitle; });
+    document.querySelector(".recipe-print").addEventListener("click", () => window.print());
+  })();
+</script>
