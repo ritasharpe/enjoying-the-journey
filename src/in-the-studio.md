@@ -31,11 +31,11 @@ description: In the Studio with Rita Sharpe.
 
 ## Watercolor
 
+![These colorful fish are watercolor collage on watercolor background. The nine panels were created for the lake house kitchen wall and were inspired by a woodcut artwork of similar fish by Alberto Guidotti (Montepulciano, Italy).](/images/studio/watercolor/02-school-of-fish.jpg)
+
 <div class="photo-grid">
 
 ![This festive buck graced our 2026 Christmas card.](/images/studio/watercolor/01-stag-with-pinecone.jpg)
-
-![These colorful fish are watercolor collage on watercolor background. The nine panels were created for the lake house kitchen wall and were inspired by a woodcut artwork of similar fish by Alberto Guidotti (Montepulciano, Italy).](/images/studio/watercolor/02-school-of-fish.jpg)
 
 ![](/images/studio/watercolor/03-coneflower-card.jpg)
 
