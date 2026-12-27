@@ -33,7 +33,7 @@ description: In the Studio with Rita Sharpe.
 
 <div class="photo-grid">
 
-![](/images/studio/watercolor/01-stag-with-pinecone.jpg)
+![This festive buck graced our 2026 Christmas card.](/images/studio/watercolor/01-stag-with-pinecone.jpg)
 
 ![](/images/studio/watercolor/02-school-of-fish.jpg)
 
