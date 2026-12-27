@@ -48,9 +48,9 @@ description: In the Studio with Rita Sharpe.
 <figcaption>These three pieces were inspired by photos taken when visiting the Dunlap family in Spain in the fall of 2026. The artwork was printed on handmade paper and made into folded greeting cards. I also made a 3-d printed wood pla box for the card set that has a line drawing of the sunset photo on the lid.</figcaption>
 </figure>
 
-<div class="photo-grid">
-
 ![This festive buck graced our 2026 Christmas card.](/images/studio/watercolor/01-stag-with-pinecone.jpg)
+
+<div class="photo-grid">
 
 ![](/images/studio/watercolor/03-coneflower-card.jpg)
 
