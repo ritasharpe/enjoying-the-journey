@@ -33,9 +33,8 @@ description: In the Studio with Rita Sharpe.
 
 ![These colorful fish are watercolor collage on watercolor background. The nine panels were created for the lake house kitchen wall and were inspired by a woodcut artwork of similar fish by Alberto Guidotti (Montepulciano, Italy).](/images/studio/watercolor/02-school-of-fish.jpg)
 
-These three pieces were inspired by photos taken when visiting the Dunlap family in Spain in the fall of 2026. The artwork was printed on handmade paper and made into folded greeting cards. I also made a 3-d printed wood pla box for the card set that has a line drawing of the sunset photo on the lid.
-
-<div class="photo-grid" style="grid-template-columns: repeat(2, 1fr)">
+<figure class="photo">
+<div class="photo-grid" style="grid-template-columns: repeat(2, 1fr); margin: 0">
 
 ![](/images/studio/watercolor/06-cypress-sunset.jpg)
 
@@ -46,6 +45,8 @@ These three pieces were inspired by photos taken when visiting the Dunlap family
 ![](/images/studio/watercolor/07-painted-box.jpg)
 
 </div>
+<figcaption>These three pieces were inspired by photos taken when visiting the Dunlap family in Spain in the fall of 2026. The artwork was printed on handmade paper and made into folded greeting cards. I also made a 3-d printed wood pla box for the card set that has a line drawing of the sunset photo on the lid.</figcaption>
+</figure>
 
 <div class="photo-grid">
 
